@@ -1,0 +1,324 @@
+{
+  "pdf": "panduan-umkm-go-digital.pdf",
+  "question_1": "Apa saja langkah mendaftarkan usaha ke Google Business Profile dan berapa lama proses verifikasinya?",
+  "question_2": "Berapa biaya MDR QRIS untuk usaha mikro dan apa saja manfaat QRIS bagi UMKM?",
+  "baseline_params": {
+    "TEMPERATURE": "0.2",
+    "TOP_K": "4",
+    "CHUNK_SIZE": "100",
+    "CHUNK_OVERLAP": "20"
+  },
+  "baseline_ingest": {
+    "source": "panduan-umkm-go-digital.pdf",
+    "pages_read": 5,
+    "chunks_stored": 33
+  },
+  "baseline_q1": {
+    "answer": "**Langkah‑langkah mendaftarkan usaha ke Google Business Profile**\n\n1. Buka situs **google.com/business** dan masuk dengan akun Google yang khusus dipakai untuk usaha (bukan akun pribadi).  \n2. Klik tombol **“Kelola sekarang”** dan isi nama usaha persis seperti yang tertera pada papan nama toko.  \n3. Lengkapi profil dengan informasi penting: kategori usaha, alamat, jam operasional, nomor telepon, foto produk, serta tautan pemesanan.  \n4. Unggah foto‑foto berkualitas tinggi (tampilan depan toko, interior, produk unggulan, menu atau harga).  \n5. Lakukan **verifikasi kepemilikan** usaha agar profil dapat dipublikasikan dan dikelola penuh.  \n\n*(Sumber: panduan‑umkm‑go‑digital.pdf, hal 1)*  \n\n**Berapa lama proses verifikasinya?**  \nInformasi mengenai durasi proses verifikasi tidak tercantum dalam dokumen yang diberikan.  \n\n*(Jawaban berdasarkan konteks yang tersedia.)*",
+    "sources": [
+      {
+        "source": "panduan-umkm-go-digital.pdf",
+        "page": 1,
+        "score": 0.7800643485513172
+      },
+      {
+        "source": "panduan-umkm-go-digital.pdf",
+        "page": 5,
+        "score": 0.562511859294079
+      }
+    ]
+  },
+  "baseline_q2": {
+    "answer": "**Biaya MDR QRIS untuk usaha mikro**  \n- **0,3 %** dari nilai transaksi.  \n- Untuk transaksi **hingga Rp 100.000**, MDR **0 %** (bebas biaya).  \n*(Sumber: panduan‑umkm‑go‑digital.pdf, hal 2)*  \n\n**Manfaat QRIS bagi UMKM**  \n1. **Praktis & higienis** – tidak perlu menyiapkan uang kembalian dan mengurangi kontak fisik uang tunai.  \n2. **Kemudahan pembayaran** – pelanggan cukup memindai kode QR, memasukkan nominal, dan pembayaran langsung tercatat ke rekening atau saldo merchant.  \n*(Sumber: panduan‑umkm‑go‑digital.pdf, hal 2)*  ",
+    "sources": [
+      {
+        "source": "panduan-umkm-go-digital.pdf",
+        "page": 2,
+        "score": 0.7353879167689935
+      }
+    ]
+  },
+  "temperature": {
+    "0.0": {
+      "answer": "**Langkah‑langkah mendaftarkan usaha ke Google Business Profile**\n\n1. Buka situs **google.com/business** dan masuk dengan akun Google yang khusus untuk usaha (bukan akun pribadi). – *panduan‑umkm‑go‑digital.pdf, hal 1*  \n2. Klik tombol **“Kelola sekarang”** dan isi **nama usaha** persis seperti yang tertera di papan nama toko. – *hal 1*  \n3. Lengkapi profil dengan data penting: kategori, alamat, jam operasional, nomor telepon, foto produk, dan tautan pemesanan. – *hal 1*  \n4. **Unggah foto berkualitas** (tampilan depan toko, interior, produk unggulan, menu atau harga). – *hal 1*  \n5. **Lakukan verifikasi** kepemilikan usaha agar profil dapat dipublikasikan dan dikelola penuh. – *hal 1*  \n\n**Berapa lama proses verifikasinya?**  \nInformasi tentang durasi proses verifikasi tidak terdapat dalam dokumen yang diunggah.  \n\n*Jawaban di atas diambil dari panduan‑umkm‑go‑digital.pdf (hal 1).*",
+      "sources": [
+        {
+          "source": "panduan-umkm-go-digital.pdf",
+          "page": 1,
+          "score": 0.7800643479691669
+        },
+        {
+          "source": "panduan-umkm-go-digital.pdf",
+          "page": 5,
+          "score": 0.5625118431674273
+        }
+      ]
+    },
+    "0.2": {
+      "answer": "**Langkah‑langkah mendaftarkan usaha ke Google Business Profile**  \n1. Buka situs **google.com/business** dan masuk dengan akun Google khusus usaha (bukan akun pribadi). – *panduan‑umkm‑go‑digital.pdf, hlm 1*  \n2. Klik tombol **Kelola sekarang** dan isi nama usaha persis seperti yang tertera pada papan nama toko. – *panduan‑umkm‑go‑digital.pdf, hlm 1*  \n3. (Langkah‑lanjutan tidak tercantum dalam dokumen yang diberikan.)  \n4. (Langkah‑lanjutan tidak tercantum dalam dokumen yang diberikan.)  \n5. (Langkah‑lanjutan tidak tercantum dalam dokumen yang diberikan.)  \n6. Unggah foto berkualitas baik: tampak depan toko, interior, produk unggulan, serta daftar menu atau harga. – *panduan‑umkm‑go‑digital.pdf, hlm 1*  \n7. Lakukan **verifikasi kepemilikan usaha** agar profil dapat dipublikasikan dan dikelola penuh. – *panduan‑umkm‑go‑digital.pdf, hlm 1*  \n\n**Berapa lama proses verifikasinya?**  \nInformasi mengenai durasi proses verifikasi tidak terdapat dalam dokumen yang diunggah.  \n\n*Jawaban di atas hanya menggunakan informasi yang ada dalam sumber yang diberikan.*",
+      "sources": [
+        {
+          "source": "panduan-umkm-go-digital.pdf",
+          "page": 1,
+          "score": 0.7800643479691669
+        },
+        {
+          "source": "panduan-umkm-go-digital.pdf",
+          "page": 5,
+          "score": 0.5625118431674273
+        }
+      ]
+    },
+    "0.8": {
+      "answer": "Berikut langkah‑langkah mendaftarkan usaha ke **Google Business Profile** menurut panduan:\n\n1. Buka situs **google.com/business** dan masuk dengan akun Google yang khusus untuk usaha (bukan akun pribadi).【panduan-umkm-go-digital.pdf | Page: 1】  \n2. Klik tombol **“Kelola sekarang”** dan isi nama usaha persis seperti yang tertera di papan nama toko.【panduan-umkm-go-digital.pdf | Page: 1】  \n3. (Langkah‑langkah selanjutnya tidak dirinci di dokumen, tetapi…)  \n4. **Langkah keenam:** unggah foto berkualitas baik (tampilan depan toko, interior, produk unggulan, dll.).【panduan-umkm-go-digital.pdf | Page: 1】  \n5. **Langkah terakhir:** lakukan **verifikasi kepemilikan usaha** agar profil dapat dipublikasikan dan dikelola penuh.【panduan-umkm-go-digital.pdf | Page: 1】\n\n**Berapa lama proses verifikasinya?**  \nDokumen yang diberikan tidak menyebutkan estimasi waktu atau lama proses verifikasi. Jadi informasi tersebut tidak ditemukan dalam sumber yang diunggah.",
+      "sources": [
+        {
+          "source": "panduan-umkm-go-digital.pdf",
+          "page": 1,
+          "score": 0.7800643479691669
+        },
+        {
+          "source": "panduan-umkm-go-digital.pdf",
+          "page": 5,
+          "score": 0.5625118431674273
+        }
+      ]
+    }
+  },
+  "top_k": {
+    "1": {
+      "answer": "Langkah‑langkah mendaftarkan usaha ke Google Business Profile :\n\n1. Buka situs **google.com/business** dan masuk dengan akun Google yang khusus dipakai untuk usaha (bukan akun pribadi).  \n2. Klik tombol **“Kelola sekarang”** dan isi nama usaha persis seperti yang tertera pada papan nama toko, supaya pelanggan tidak bingung.  \n\n**Berapa lama proses verifikasinya?**  \nInformasi tentang durasi proses verifikasi tidak terdapat dalam dokumen yang diunggah.  \n\n*Source: panduan‑umkm‑go‑digital.pdf, halaman 1.*",
+      "sources": [
+        {
+          "source": "panduan-umkm-go-digital.pdf",
+          "page": 1,
+          "score": 0.7800643479691669
+        }
+      ]
+    },
+    "4": {
+      "answer": "**Langkah‑langkah mendaftarkan usaha ke Google Business Profile**\n\n1. Buka situs **google.com/business** dan masuk dengan akun Google khusus usaha (bukan akun pribadi). – *panduan‑umkm‑go‑digital.pdf, hlm 1*  \n2. Klik tombol **Kelola sekarang** dan isi nama usaha persis seperti yang tertera di papan nama toko. – *hlm 1*  \n3. Lengkapi profil dengan kategori, alamat, jam operasional, nomor telepon, foto produk, dan tautan pemesanan. – *hlm 1*  \n4. Unggah foto berkualitas (tampak depan toko, interior, produk unggulan, menu/harga). – *hlm 1*  \n5. Lakukan **verifikasi kepemilikan** usaha agar profil dapat dipublikasikan dan dikelola penuh. – *hlm 1*  \n\n**Berapa lama proses verifikasinya?**  \nInformasi tentang durasi proses verifikasi tidak terdapat dalam dokumen yang diunggah.  \n\n*Referensi: panduan‑umkm‑go‑digital.pdf, halaman 1.*",
+      "sources": [
+        {
+          "source": "panduan-umkm-go-digital.pdf",
+          "page": 1,
+          "score": 0.7800643479691669
+        },
+        {
+          "source": "panduan-umkm-go-digital.pdf",
+          "page": 5,
+          "score": 0.5625118431674273
+        }
+      ]
+    },
+    "8": {
+      "answer": "**Langkah‑langkah mendaftarkan usaha ke Google Business Profile**\n\n1. Buka situs **google.com/business** dan masuk dengan akun Google khusus usaha (bukan akun pribadi).【panduan-umkm-go-digital.pdf | Page 1】  \n2. Klik tombol **“Kelola sekarang”** dan isi nama usaha persis seperti yang tertera pada papan nama toko.【panduan-umkm-go-digital.pdf | Page 1】  \n3. Lengkapi profil dengan kategori, alamat, jam operasional, nomor telepon, foto produk, dll. (profil lengkap mencakup nama, kategori, alamat, jam, telepon, foto, tautan pemesanan).【panduan-umkm-go-digital.pdf | Page 1】  \n4. **Langkah keenam** – unggah foto berkualitas (tampak depan toko, interior, produk unggulan, menu atau harga).【panduan-umkm-go-digital.pdf | Page 1】  \n5. Lakukan **verifikasi kepemilikan usaha** agar profil dapat dipublikasikan dan dikelola penuh.【panduan-umkm-go-digital.pdf | Page 1】\n\n**Berapa lama proses verifikasinya?**\n\n- **Verifikasi video** (metode paling umum): 3 – 5 hari kerja sejak video dikirim.【panduan-umkm-go-digital.pdf | Page 1】  \n- **Verifikasi lewat panggilan telepon atau SMS**: waktu lebih singkat, tergantung jenis usaha (tidak disebutkan angka pasti).  \n- **Verifikasi lewat kartu pos** (kode verifikasi dikirim ke alamat usaha): 5 – 14 hari.【panduan-umkm-go-digital.pdf | Page 1】\n\nJadi, proses pendaftaran meliputi lima langkah utama di atas, dan verifikasi biasanya memakan **3‑5 hari kerja** bila menggunakan video, atau **5‑14 hari** bila menggunakan kartu pos.",
+      "sources": [
+        {
+          "source": "panduan-umkm-go-digital.pdf",
+          "page": 1,
+          "score": 0.7800643479691669
+        },
+        {
+          "source": "panduan-umkm-go-digital.pdf",
+          "page": 5,
+          "score": 0.5625118431674273
+        },
+        {
+          "source": "panduan-umkm-go-digital.pdf",
+          "page": 3,
+          "score": 0.5373754186122401
+        }
+      ]
+    }
+  },
+  "chunk_size": {
+    "50": {
+      "ingest": {
+        "source": "panduan-umkm-go-digital.pdf",
+        "pages_read": 5,
+        "chunks_stored": 73
+      },
+      "ask": {
+        "answer": "Langkah‑langkah mendaftarkan usaha ke **Google Business Profile** yang tercantum dalam dokumen adalah:\n\n1. Buka situs **google.com/business**.  \n2. Masuk menggunakan **akun Google khusus usaha** (bukan akun pribadi pemilik).  \n   *(Sumber: panduan‑umkm‑go‑digital.pdf, hlm 1)*  \n\nDokumen tidak menyebutkan berapa lama proses verifikasi profil usaha tersebut. Jadi informasi tentang durasi verifikasi tidak ditemukan dalam dokumen yang diunggah.",
+        "sources": [
+          {
+            "source": "panduan-umkm-go-digital.pdf",
+            "page": 1,
+            "score": 0.803169420391622
+          },
+          {
+            "source": "panduan-umkm-go-digital.pdf",
+            "page": 5,
+            "score": 0.6519516424598575
+          }
+        ]
+      }
+    },
+    "100": {
+      "ingest": {
+        "source": "panduan-umkm-go-digital.pdf",
+        "pages_read": 5,
+        "chunks_stored": 33
+      },
+      "ask": {
+        "answer": "Berikut langkah‑langkah utama mendaftarkan usaha ke **Google Business Profile** :\n\n1. Buka situs **google.com/business** dan masuk menggunakan akun Google yang khusus untuk usaha (bukan akun pribadi).  \n2. Klik tombol **“Kelola sekarang”** dan isi **nama usaha** persis seperti yang tertera pada papan nama toko.  \n3. Lengkapi profil dengan kategori, alamat, jam operasional, nomor telepon, foto produk, dan tautan pemesanan.  \n4. **Unggah foto berkualitas** (tampilan depan toko, interior, produk unggulan, menu atau harga).  \n5. Lakukan **verifikasi kepemilikan usaha** agar profil dapat dipublikasikan dan dikelola penuh.  \n\n*(Sumber: panduan‑umkm‑go‑digital.pdf, hal 1)*  \n\n**Berapa lama proses verifikasinya?**  \nDokumen tidak menyebutkan estimasi waktu verifikasi, sehingga informasi tersebut tidak tersedia dalam sumber yang diunggah.",
+        "sources": [
+          {
+            "source": "panduan-umkm-go-digital.pdf",
+            "page": 1,
+            "score": 0.7800643485513172
+          },
+          {
+            "source": "panduan-umkm-go-digital.pdf",
+            "page": 5,
+            "score": 0.562511859294079
+          }
+        ]
+      }
+    },
+    "120": {
+      "ingest": {
+        "source": "panduan-umkm-go-digital.pdf",
+        "pages_read": 5,
+        "chunks_stored": 26
+      },
+      "ask": {
+        "answer": "**Langkah mendaftarkan usaha ke Google Business Profile**\n\n1. Buka situs **google.com/business** dan masuk dengan akun Google yang khusus untuk usaha (bukan akun pribadi).  \n2. Klik tombol **“Kelola sekarang”** dan isi nama usaha persis seperti yang tertera pada papan nama toko.  \n3. (Langkah‑langkah selanjutnya tidak dirinci lengkap dalam dokumen, tetapi) pada langkah keenam **unggah foto** berkualitas (tampak depan toko, interior, produk unggulan, dll.).  \n4. Lakukan **verifikasi kepemilikan usaha** agar profil dapat dipublikasikan dan dikelola penuh.  \n\n(Sumber: *panduan-umkm-go-digital.pdf*, halaman 1)\n\n**Berapa lama proses verifikasinya?**  \nDokumen hanya menjelaskan bahwa verifikasi diperlukan untuk membuktikan kepemilikan, tetapi tidak menyebutkan estimasi waktu proses verifikasi. Jadi informasi tentang lama verifikasi tidak ditemukan dalam dokumen yang diunggah.",
+        "sources": [
+          {
+            "source": "panduan-umkm-go-digital.pdf",
+            "page": 1,
+            "score": 0.7996253438529501
+          },
+          {
+            "source": "panduan-umkm-go-digital.pdf",
+            "page": 5,
+            "score": 0.5625118592940791
+          }
+        ]
+      }
+    }
+  },
+  "chunk_overlap": {
+    "0": {
+      "ingest": {
+        "source": "panduan-umkm-go-digital.pdf",
+        "pages_read": 5,
+        "chunks_stored": 33
+      },
+      "ask": {
+        "answer": "**Langkah‑langkah mendaftarkan usaha ke Google Business Profile**\n\n1. Buka situs **google.com/business** dan masuk dengan akun Google khusus usaha (bukan akun pribadi). – *panduan‑umkm‑go‑digital.pdf, hal 1*  \n2. Klik tombol **Kelola sekarang** dan isi nama usaha persis seperti yang tertera pada papan nama toko. – *panduan‑umkm‑go‑digital.pdf, hal 1*  \n3. (Langkah‑lanjutan tidak dirinci dalam dokumen, tetapi selanjutnya biasanya meliputi pengisian kategori, alamat, jam operasional, nomor telepon, dan foto produk.)  \n4. **Langkah keenam**: unggah foto berkualitas (tampilan depan toko, interior, produk unggulan, menu atau harga). – *panduan‑umkm‑go‑digital.pdf, hal 1*  \n5. **Langkah terakhir**: lakukan verifikasi kepemilikan usaha agar profil dapat dipublikasikan dan dikelola penuh. – *panduan‑umkm‑go‑digital.pdf, hal 1*  \n\n**Lama proses verifikasi**  \nDokumen tidak menyebutkan berapa lama proses verifikasi tersebut berlangsung. Jadi informasi tentang durasi verifikasi tidak ditemukan dalam sumber yang diberikan.",
+        "sources": [
+          {
+            "source": "panduan-umkm-go-digital.pdf",
+            "page": 1,
+            "score": 0.7800643485513172
+          },
+          {
+            "source": "panduan-umkm-go-digital.pdf",
+            "page": 5,
+            "score": 0.562511859294079
+          }
+        ]
+      }
+    },
+    "20": {
+      "ingest": {
+        "source": "panduan-umkm-go-digital.pdf",
+        "pages_read": 5,
+        "chunks_stored": 33
+      },
+      "ask": {
+        "answer": "**Langkah‑langkah mendaftarkan usaha ke Google Business Profile**\n\n1. Buka situs **google.com/business** dan masuk dengan akun Google yang khusus untuk usaha (bukan akun pribadi).  \n2. Klik tombol **“Kelola sekarang”** dan isi nama usaha persis seperti yang tertera pada papan nama toko.  \n3. (Langkah‑langkah selanjutnya tidak dirinci lengkap dalam dokumen, tetapi disebutkan bahwa setelah mengisi data dasar, Anda harus melengkapi profil dengan kategori, alamat, jam operasional, nomor telepon, foto produk, dll.)  \n4. **Langkah keenam**: unggah foto berkualitas (tampak depan toko, interior, produk unggulan, menu atau harga).  \n5. **Langkah terakhir**: lakukan **verifikasi kepemilikan usaha** agar profil dapat dipublikasikan dan dikelola penuh.  \n\n(Sumber: *panduan-umkm-go-digital.pdf*, halaman 1)\n\n**Berapa lama proses verifikasinya?**  \nDokumen yang diberikan tidak menyebutkan estimasi waktu untuk proses verifikasi. Jadi informasi tentang lama verifikasi tidak ditemukan dalam sumber yang diunggah.",
+        "sources": [
+          {
+            "source": "panduan-umkm-go-digital.pdf",
+            "page": 1,
+            "score": 0.7800643485513172
+          },
+          {
+            "source": "panduan-umkm-go-digital.pdf",
+            "page": 5,
+            "score": 0.562511859294079
+          }
+        ]
+      }
+    },
+    "40": {
+      "ingest": {
+        "source": "panduan-umkm-go-digital.pdf",
+        "pages_read": 5,
+        "chunks_stored": 35
+      },
+      "ask": {
+        "answer": "**Langkah‑langkah mendaftarkan usaha ke Google Business Profile**\n\n1. **Buka situs Google Business** – masuk ke `google.com/business` menggunakan akun Google yang khusus untuk usaha, bukan akun pribadi.  \n   *Sumber: panduan‑umkm‑go‑digital.pdf, hal 1*  \n\n2. **Isi profil lengkap** – masukkan nama usaha, kategori, alamat, jam operasional, nomor telepon, foto produk, dan tautan pemesanan.  \n\n3. **Unggah foto berkualitas** – foto tampak depan toko, interior, produk unggulan, serta daftar menu atau harga.  \n   *Sumber: panduan‑umkm‑go‑digital.pdf, hal 1*  \n\n4. **Lakukan verifikasi kepemilikan** – bukti bahwa pengelola profil adalah pemilik atau pengelola sah usaha.  \n   *Sumber: panduan‑umkm‑go‑digital.pdf, hal 1 & hal 5*  \n\n**Berapa lama proses verifikasinya?**  \nInformasi tentang durasi proses verifikasi tidak terdapat dalam dokumen yang diunggah.  \n\n*Jawaban di atas hanya merujuk pada sumber yang tersedia.*",
+        "sources": [
+          {
+            "source": "panduan-umkm-go-digital.pdf",
+            "page": 1,
+            "score": 0.7808239781524678
+          },
+          {
+            "source": "panduan-umkm-go-digital.pdf",
+            "page": 5,
+            "score": 0.562511859294079
+          }
+        ]
+      }
+    }
+  },
+  "final": {
+    "params": {
+      "TEMPERATURE": "0.0",
+      "TOP_K": "8",
+      "CHUNK_SIZE": "100",
+      "CHUNK_OVERLAP": "20"
+    },
+    "ingest": {
+      "source": "panduan-umkm-go-digital.pdf",
+      "pages_read": 5,
+      "chunks_stored": 33
+    },
+    "q1": {
+      "answer": "**Langkah‑langkah mendaftarkan usaha ke Google Business Profile**\n\n1. Buka `google.com/business` dan masuk dengan akun Google **khusus usaha**, bukan akun pribadi.  \n2. Klik tombol **“Kelola sekarang”** dan isi nama usaha persis seperti yang tertera pada papan nama toko.  \n3. (Langkah‑langkah selanjutnya – mengisi kategori, alamat, jam operasional, nomor telepon, foto produk, dll – disebutkan dalam deskripsi profil lengkap, meski tidak dirinci satu‑per‑satu dalam teks).  \n4. **Langkah keenam**: unggah foto berkualitas (tampilan depan toko, interior, produk unggulan, menu/harga).  \n5. **Langkah terakhir**: lakukan **verifikasi kepemilikan usaha** agar profil dapat dipublikasikan dan dikelola penuh.  \n\n*(Sumber: *panduan‑umkm‑go‑digital.pdf*, halaman 1)*  \n\n**Berapa lama proses verifikasinya?**\n\n- **Verifikasi video** (metode paling umum) biasanya memakan **3 – 5 hari kerja** sejak video dikirim.  \n- **Verifikasi lewat panggilan telepon atau SMS** tersedia untuk beberapa usaha (waktu tidak disebutkan secara spesifik).  \n- **Verifikasi lewat kartu pos** (kode verifikasi dikirim ke alamat usaha) dapat memakan **5 – 14 hari**.  \n\n*(Sumber: *panduan‑umkm‑go‑digital.pdf*, halaman 1)*  ",
+      "sources": [
+        {
+          "source": "panduan-umkm-go-digital.pdf",
+          "page": 1,
+          "score": 0.7800643485513172
+        },
+        {
+          "source": "panduan-umkm-go-digital.pdf",
+          "page": 5,
+          "score": 0.562511859294079
+        },
+        {
+          "source": "panduan-umkm-go-digital.pdf",
+          "page": 3,
+          "score": 0.5373754561765378
+        }
+      ]
+    },
+    "q2": {
+      "answer": "**Biaya MDR QRIS untuk usaha mikro**  \n- MDR ditetapkan **0,3 % dari nilai transaksi**. Contohnya, transaksi Rp100.000 dikenakan biaya Rp300.  \n- Untuk transaksi **hingga Rp100.000**, MDR **0 % (bebas biaya)** sehingga tidak ada potongan sama sekali.  \n*(Sumber: panduan‑umkm‑go‑digital.pdf, halaman 2)*  \n\n**Manfaat QRIS bagi UMKM**  \n1. **Praktis & higienis** – tidak perlu menyiapkan uang kembalian dan mengurangi kontak fisik uang tunai.  \n2. **Satu kode QR untuk semua aplikasi** – meja kasir lebih rapi, pelanggan dapat pilih aplikasi favoritnya.  \n3. **Transaksi tercatat otomatis secara digital** – memudahkan rekap penjualan harian dan pemisahan uang usaha dari uang pribadi.  \n4. **Catatan digital sebagai bukti arus kas** – dapat dipakai saat mengajukan pembiayaan ke bank atau lembaga keuangan.  \n\n*(Sumber: panduan‑umkm‑go‑digital.pdf, halaman 2)*  ",
+      "sources": [
+        {
+          "source": "panduan-umkm-go-digital.pdf",
+          "page": 2,
+          "score": 0.7353879167689935
+        },
+        {
+          "source": "panduan-umkm-go-digital.pdf",
+          "page": 1,
+          "score": 0.380493276641961
+        },
+        {
+          "source": "panduan-umkm-go-digital.pdf",
+          "page": 5,
+          "score": 0.3570759453801531
+        }
+      ]
+    }
+  }
+}

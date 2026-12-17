@@ -1,6 +1,12 @@
 from groq import AsyncGroq
-from config import GROQ_MODEL
-client = AsyncGroq()
+
+from config import GROQ_BASE_URL, GROQ_MODEL, TEMPERATURE
+
+# GROQ_API_KEY dibaca otomatis dari environment / file .env oleh SDK Groq.
+# GROQ_BASE_URL opsional; bila tidak diisi, SDK memakai endpoint resmi Groq.
+client = AsyncGroq(base_url=GROQ_BASE_URL) if GROQ_BASE_URL else AsyncGroq()
+
+
 async def generate_text(
     system_prompt: str,
     user_prompt: str,
@@ -17,6 +23,6 @@ async def generate_text(
                 "content": user_prompt,
             },
         ],
-        temperature=0.2,
+        temperature=TEMPERATURE,
     )
     return response.choices[0].message.content or ""
